@@ -1,9 +1,9 @@
 class_of_maths = {"Robert":60,"Emily":70,"Sam":80,"Julie":90,"Steve":100}
-Robert_score = class_of_maths.get{"Robert" : 60}
-Emily_score = class_of_maths.get{"Emily" : 70}
-Sam_score = class_of_maths.get{"Sam" : 80}
-Julie_score = class_of_maths.get{"Julie" : 90}
-Steve_score = class_of_maths.get{"Steve" : 100}
+Robert_score = class_of_maths.get({"Robert" : 60})
+Emily_score = class_of_maths.get({"Emily" : 70})
+Sam_score = class_of_maths.get({"Sam" : 80})
+Julie_score = class_of_maths.get({"Julie" : 90})
+Steve_score = class_of_maths.get({"Steve" : 100})
 max() = Steve_score
 print(max())
 min() = Robert_score
